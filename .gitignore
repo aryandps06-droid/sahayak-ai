@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Local SQLite database & private uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/sahayak.db
+backend/uploads/
+
+# Build & logs
+dist/
+*.log
+.DS_Store
+Thumbs.db
